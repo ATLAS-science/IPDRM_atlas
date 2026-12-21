@@ -1,0 +1,10 @@
+# IPDRM 2020 (4th IPDRM), held with SC 2020
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Scheduling across Multiple Applications using Task-Based Programming Models | Minh Thanh Chung {Minh Thanh Chung Dblpbjdxcfhe}; Josef Weidendorfer {Josef Weidendorfer Dblpbaxbbfc}; Philipp Samfass {Philipp Samfass Dblpbiixbdac}; Karl Fuerlinger {Karl Fuerlinger Dblpaixbieg}; Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}
+MENPS: A Decentralized Distributed Shared Memory Exploiting RDMA | Wataru Endo {Wataru Endo Dblpbhfxajci}; Shigeyuki Sato {Shigeyuki Sato Dblpdgxbcde}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+RaDD Runtimes: Radical and Different Distributed Runtimes with SmartNICs | Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Whit Schonbein {Whit Schonbein Dblpbbhxbghb}; Scott Levy {Scott Levy Dblpbdcxbhbd}
+CODIR: Towards an MLIR Codelet Model Dialect | Ryan Kabrick {Ryan Kabrick Dblpcifxefcb}; Diego A. Roa Perdomo {Diego A. Roa Perdomo Dblpcifxefbc}; Siddhisanket Raskar {Siddhisanket Raskar Dblpceixdfjc}; Jose Manuel Monsalve Diaz {Jose Manuel Monsalve Diaz Dblpccexagbf}; Dawson Fox {Dawson Fox Dblpcifxeecf}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+DEMAC: A Modular Platform for HW-SW Co-Design | Diego A. Roa Perdomo {Diego A. Roa Perdomo Dblpcifxefbc}; Ryan Kabrick {Ryan Kabrick Dblpcifxefcb}; Jose Manuel Monsalve Diaz {Jose Manuel Monsalve Diaz Dblpccexagbf}; Siddhisanket Raskar {Siddhisanket Raskar Dblpceixdfjc}; Dawson Fox {Dawson Fox Dblpcifxeecf}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+MPI Meets Cloud: Case Study with Amazon EC2 and Microsoft Azure | Shulei Xu {Shulei Xu Dblpcgexbdbi}; Seyedeh Mahdieh Ghazimirsaeed {Seyedeh Mahdieh Ghazimirsaeed Dblpcghxehdi}; Jahanzeb Maqbool Hashmi {Jahanzeb Maqbool Hashmi Dblpbjexbdje}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}

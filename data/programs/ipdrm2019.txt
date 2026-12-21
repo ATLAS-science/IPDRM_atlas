@@ -1,0 +1,10 @@
+# IPDRM 2019 (3rd IPDRM), held with SC 2019
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Assessing the Performance Impact of using an Active Global Address Space in HPX: A Case for AGAS | Parsa Amini {Parsa Amini Dblpccixhhih}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}
+Advert: An Asynchronous Runtime for Fine-Grained Network Systems | Ryan D. Friese {Ryan D. Friese Dblpcacxggfd}; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}; Roberto Gioiosa {Roberto Gioiosa Dblpdjxccid}; Mark Raugas {Mark Raugas Dblpjgxjccj}; Thomas Warfel {Thomas Warfel Dblpbaxedic}
+Sequential Codelet Model of Program Execution. A Super-Codelet model based on the Hierarchical Turing Machine | José Monsalve {José Monsalve Dblpbicxifgc}; Kevin Harms {Kevin Harms Dblpagxhfff}; Kalyan Kumaran {Kalyan Kumaran Dblpeaxhijd}; Guang Gao {Guang R. Gao Dblpgxguangrgao}
+Leveraging Network-level parallelism with Multiple Process-Endpoints for MPI Broadcast | Amit Ruhela {Amit Ruhela Dblpabxbafec}; Bharath Ramesh {Bharath Ramesh Dblpcfixhbgh}; Sourav Chakraborty {Sourav Chakraborty Dblpijxdeiiyd}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Jahanzeb Maqbool Hashmi {Jahanzeb Maqbool Hashmi Dblpbjexbdje}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+Characterizing the Performance of Executing Many-tasks on Summit | Matteo Turilli {Matteo Turilli Dblphbxfgch}; André Merzky {André Merzky Dblpfixdjib}; Thomas J. Naughton {Thomas J. Naughton Dblpaexbdee}; Wael R. Elwasif {Wael R. Elwasif Dblpajxebje}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+Design and Evaluation of Shared Memory CommunicationBenchmarks on Emerging Architectures using MVAPICH2 | Shulei Xu {Shulei Xu Dblpcgexbdbi}; Jahanzeb Maqbool Hashmi {Jahanzeb Maqbool Hashmi Dblpbjexbdje}; Sourav Chakraborty {Sourav Chakraborty Dblpijxdeiiyd}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
