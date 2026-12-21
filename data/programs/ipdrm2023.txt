@@ -1,0 +1,7 @@
+# IPDRM 2023 (6th IPDRM), held with SC 2023
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+MPI-xCCL: A Portable MPI Library over Collective Communication Libraries for Various Accelerators | Chen-Chun Chen {Chen-Chun Chen Dblpbifxigaeyb}; Kawthar Shafie Khorassani {Kawthar Shafie Khorassani Dblpcfexhgih}; Pouya Kousha {Pouya Kousha Dblpcchxibid}; Qinghua Zhou {Qinghua Zhou Dblpedxgabh}; Jinghan Yao {Jinghan Yao Dblpcdjxfajc}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+A gem5 Implementation of the Sequential Codelet Model: Reducing Overhead and Expanding the Software Memory Interface | Dawson Fox {Dawson Fox Dblpcifxeecf}; Jose Manuel Monsalve Diaz {Jose Manuel Monsalve Diaz Dblpccexagbf}; Xiaoming Li {Xiaoming Li Dblpdgxdahbyba}
+Dask-Extended External Tasks for HPC/ML In transit Workflows | Amal Gueroudji {Amal Gueroudji Dblpdbcxdjee}; Julien Bigot {Julien Bigot Dblpafxcejf}; Bruno Raffin {Bruno Raffin Dblphexcggc}; Robert B. Ross {Robert B. Ross Dblprxrbross}

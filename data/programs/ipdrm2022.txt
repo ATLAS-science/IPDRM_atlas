@@ -1,0 +1,9 @@
+# IPDRM 2022 (5th IPDRM), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages); dblp (conf/ws-ipdrm) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@talk Challenges and Success Stories Migrating Software and Applications to Frontier | Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}
+@talk Global Tasking Model Using OpenMP: Myth or Reality in the Making | Abid Malik {Abid Malik Dblpcaexffhf}
+SABO: Dynamic MPI+OpenMP Resource Balancer | Cassandra Rocha Barbosa {Cassandra Rocha Barbosa Dblpchbxggdf}; Pierre Lemarinier {Pierre Lemarinier Dblpebxehgi}; Guillaume Papauré {Guillaume Papauré Dblpcaexffhj}; Marc Pérache {Marc Pérache Dblpjgxgiab}; Michaël Krajecki {Michaël Krajecki Dblpfjxfchi}
+LEC-PR: Proactive Recovery Method in Erasure-Coded Storage | Ying Song {Ying Song Dblpedxeeed}; Mingjie Yang {Mingjie Yang Dblpchixbebh}; Bo Wang {Bo Wang Dblphcxgibbybi}
+Petri Nets for Concurrent Programming | Marshall Rawson {Marshall Rawson Dblpdcgxbeha}; Michael G. Rawson {Michael G. Rawson Dblpdbfxfacb}

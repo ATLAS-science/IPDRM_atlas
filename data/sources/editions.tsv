@@ -1,0 +1,9 @@
+# One row per edition of IPDRM. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2016	1	ipdps	May 27, 2016	Chicago, Illinois, USA	https://ieeexplore.ieee.org/xpl/conhome/7518534/proceeding
+2	2017	2	ipdps	June 2, 2017	Orlando, Florida, USA	https://ipdrm.github.io
+3	2019	3	sc	November 22, 2019	Denver, Colorado, USA	https://ieeexplore.ieee.org/xpl/conhome/8949437/proceeding
+4	2020	4	sc	November 13, 2020	online (SC20, Atlanta, Georgia, USA)	https://doi.org/10.1109/IPDRM51949.2020
+5	2022	5	sc	November 2022	Dallas, Texas, USA	https://doi.org/10.1109/IPDRM56689.2022
+6	2023	6	sc	November 2023	Denver, Colorado, USA	https://dblp.org/db/conf/sc/index.html
+7	2025	7	sc	November 2025	St. Louis, Missouri, USA	https://dblp.org/db/conf/sc/index.html

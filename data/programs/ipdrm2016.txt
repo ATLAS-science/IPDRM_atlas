@@ -1,0 +1,14 @@
+# IPDRM 2016 (1st IPDRM), held with IPDPS 2016
+# source: dblp (conf/ipps) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote IPDRM 2016 Keynote | Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}
+Non-intrusive Migration of MPI Processes in OS-Bypass Networks | Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Carsten Clauss {Carsten Clauss Dblpihxddbg}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Stephan Krempel {Stephan Krempel Dblpefxbdhd}; Thomas Moschny {Thomas Moschny Dblpfaxchi}; Antonello Monti {Antonello Monti Dblpdhxbcdf}
+Photon: Remote Memory Access Middleware for High-Performance Runtime Systems | Ezra Kissel {Ezra Kissel Dblpdexdhja}; Martin Swany {Martin Swany Dblpeexdibb}
+Asynchronous Runtimes in Action: An Introspective Framework for a Next Gen Runtime | Joshua Suetterlein {Joshua Suetterlein Dblpbdcxgjfa}; Joshua Landwehr {Joshua Landwehr Dblpbfhxgebg}; Andrés Márquez {Andrés Márquez Dblpcbxdagd}; Joseph B. Manzano {Joseph B. Manzano Dblpehxhacj}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+OWBP: Flash-Aware Offline Write Buffer Policy | Alireza Haghdoost {Alireza Haghdoost Dblphcxbagdc}; David H. C. Du {David H. C. Du Dblpdxdhcdu}
+Topology-Aware Rank Reordering for MPI Collectives | Seyed Hessam Mirsadeghi {Seyed Hessam Mirsadeghi Dblpbhdxfeej}; Ahmad Afsahi {Ahmad Afsahi Dblpbbxbbbc}
+GPUShare: Fair-Sharing Middleware for GPU Clouds | Anshuman Goswami {Anshuman Goswami Dblpbfhxciie}; Jeffrey S. Young {Jeffrey S. Young Dblpbjixiggb}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Naila Farooqui {Naila Farooqui Dblpfixjjfi}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}
+Performance Characterization of Hypervisor-and Container-Based Virtualization for HPC on SR-IOV Enabled InfiniBand Clusters | Jie Zhang {Jie Zhang Dblpiexgiijyef}; Xiaoyi Lu {Xiaoyi Lu Dblpchxfggayb}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+Macaca: A Scalable and Energy-Efficient Platform for Coupling Cloud Computing with Distributed Embedded Computing | Heng Zhang {Heng Zhang Dblpffxicgyf}; Chunliang Hao {Chunliang Hao Dblpbhhxdhbc}; Yanjun Wu {Yanjun Wu Dblpabxdcgj}; Mingshu Li {Mingshu Li Dblpjaxefhayb}
+Benchmarking Streaming Computation Engines: Storm, Flink and Spark Streaming | Sanket Chintapalli {Sanket Chintapalli Dblpbidxieei}; Derek Dagit {Derek Dagit Dblpbbhxhjjd}; Bobby Evans {Bobby Evans Dblpbidxifcb}; Reza Farivar {Reza Farivar Dblpaaxfcdiyc}; Thomas Graves {Thomas Graves Dblpbebxjbbc}; Mark Holderbaugh {Mark Holderbaugh Dblpbidxiffi}; Zhuo Liu {Zhuo Liu Dblpifxbiac}; Kyle Nusbaum {Kyle Nusbaum Dblpbidxieed}; Kishorkumar Patil {Kishorkumar Patil Dblpbidxidee}; Boyang Peng {Boyang Peng Dblpbdfxdbdh}; Paul Poulosky {Paul Poulosky Dblpbidxieca}
