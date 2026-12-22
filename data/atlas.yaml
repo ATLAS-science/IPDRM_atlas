@@ -3,8 +3,8 @@ id: ipdrm
 short: "IPDRM"
 name: "Workshop on Emerging Parallel and Distributed Runtime Systems and Middleware"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/IPDRM_atlas
-site: https://zebozebo702.github.io/IPDRM_atlas/
+repo: https://github.com/ATLAS-science/IPDRM_atlas
+site: https://atlas-science.github.io/IPDRM_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at IPDRM, the Workshop on Emerging Parallel and Distributed Runtime Systems and Middleware:
   a workshop on runtime systems and middleware: the software layer that runs parallel programs on many machines. It began in 2016 with IPDPS (Chicago; 2017 Orlando) and has met with SC since 2019 (none in 2018, 2021 and 2024).

@@ -1,6 +1,6 @@
 # IPDRM Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/IPDRM_atlas/**
+**Open the atlas: https://atlas-science.github.io/IPDRM_atlas/**
 
 A map of the people of **IPDRM, the Workshop on Emerging Parallel and Distributed Runtime Systems and Middleware**: a workshop on runtime systems and middleware: the software layer that runs parallel programs on many machines.
 
