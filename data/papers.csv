@@ -1,43 +1,43 @@
-edition,year,kind,title,people,session,programme
-1,2016,keynote,IPDRM 2016 Keynote,Henry Hoffmann,,ipdrm2016.txt
-1,2016,paper,Non-intrusive Migration of MPI Processes in OS-Bypass Networks,Simon Pickartz; Carsten Clauss; Stefan Lankes; Stephan Krempel; Thomas Moschny; Antonello Monti,,ipdrm2016.txt
-1,2016,paper,Photon: Remote Memory Access Middleware for High-Performance Runtime Systems,Ezra Kissel; Martin Swany,,ipdrm2016.txt
-1,2016,paper,Asynchronous Runtimes in Action: An Introspective Framework for a Next Gen Runtime,Joshua Suetterlein; Joshua Landwehr; Andrés Márquez; Joseph B. Manzano; Guang R. Gao,,ipdrm2016.txt
-1,2016,paper,OWBP: Flash-Aware Offline Write Buffer Policy,Alireza Haghdoost; David H. C. Du,,ipdrm2016.txt
-1,2016,paper,Topology-Aware Rank Reordering for MPI Collectives,Seyed Hessam Mirsadeghi; Ahmad Afsahi,,ipdrm2016.txt
-1,2016,paper,GPUShare: Fair-Sharing Middleware for GPU Clouds,Anshuman Goswami; Jeffrey S. Young; Karsten Schwan; Naila Farooqui; Ada Gavrilovska; Matthew Wolf; Greg Eisenhauer,,ipdrm2016.txt
-1,2016,paper,Performance Characterization of Hypervisor-and Container-Based Virtualization for HPC on SR-IOV Enabled InfiniBand Clusters,Jie Zhang; Xiaoyi Lu; Dhabaleswar K. Panda,,ipdrm2016.txt
-1,2016,paper,Macaca: A Scalable and Energy-Efficient Platform for Coupling Cloud Computing with Distributed Embedded Computing,Heng Zhang; Chunliang Hao; Yanjun Wu; Mingshu Li,,ipdrm2016.txt
-1,2016,paper,"Benchmarking Streaming Computation Engines: Storm, Flink and Spark Streaming",Sanket Chintapalli; Derek Dagit; Bobby Evans; Reza Farivar; Thomas Graves; Mark Holderbaugh; Zhuo Liu; Kyle Nusbaum; Kishorkumar Patil; Boyang Peng; Paul Poulosky,,ipdrm2016.txt
-2,2017,paper,Characterizing and Improving the Performance of Many-Core Task-Based Parallel Programming Runtimes,Jaume Bosch; Xubin Tan; Carlos Álvarez; Daniel Jiménez-González; Xavier Martorell; Eduard Ayguadé,,ipdrm2017.txt
-2,2017,paper,A Memory Heterogeneity-Aware Runtime System for Bandwidth-Sensitive HPC Applications,Kavitha Chandrasekar; Xiang Ni; Laxmikant V. Kalé,,ipdrm2017.txt
-2,2017,paper,SmartBlock: An Approach to Standardizing In Situ Workflow Components,Alexis Champsaur; Jay F. Lofstead; Jai Dayal; Matthew Wolf; Greg Eisenhauer; Patrick M. Widener; Ada Gavrilovska,,ipdrm2017.txt
-2,2017,paper,A Case Study in Computational Caching Microservices for HPC,John Jenkins; Galen M. Shipman; Jamaludin Mohd-Yusof; Kipton Barros; Philip H. Carns; Robert B. Ross,,ipdrm2017.txt
-2,2017,paper,A Load-Balanced Parallel and Distributed Sorting Algorithm Implemented with PGX.D,Zahra Khatami; Sungpack Hong; Jinsoo Lee; Siegfried Depner; Hassan Chafi; J. Ramanujam; Hartmut Kaiser,,ipdrm2017.txt
-2,2017,paper,Performance Prediction of HPC Applications on Intel Processors,Carlos Rosales; Antonio Gómez-Iglesias; Si Liu; Feng Chen; Lei Huang; Hang Liu; Antia Lamas-Linares; John Cazes,,ipdrm2017.txt
-2,2017,paper,vPHI: Enabling Xeon Phi Capabilities in Virtual Machines,Stefanos Gerangelos; Nectarios Koziris,,ipdrm2017.txt
-3,2019,paper,Assessing the Performance Impact of using an Active Global Address Space in HPX: A Case for AGAS,Parsa Amini; Hartmut Kaiser,,ipdrm2019.txt
-3,2019,paper,Advert: An Asynchronous Runtime for Fine-Grained Network Systems,Ryan D. Friese; Antonino Tumeo; Roberto Gioiosa; Mark Raugas; Thomas Warfel,,ipdrm2019.txt
-3,2019,paper,Sequential Codelet Model of Program Execution. A Super-Codelet model based on the Hierarchical Turing Machine,José Monsalve; Kevin Harms; Kalyan Kumaran; Guang R. Gao,,ipdrm2019.txt
-3,2019,paper,Leveraging Network-level parallelism with Multiple Process-Endpoints for MPI Broadcast,Amit Ruhela; Bharath Ramesh; Sourav Chakraborty; Hari Subramoni; Jahanzeb Maqbool Hashmi; Dhabaleswar K. Panda,,ipdrm2019.txt
-3,2019,paper,Characterizing the Performance of Executing Many-tasks on Summit,Matteo Turilli; André Merzky; Thomas J. Naughton; Wael R. Elwasif; Shantenu Jha,,ipdrm2019.txt
-3,2019,paper,Design and Evaluation of Shared Memory CommunicationBenchmarks on Emerging Architectures using MVAPICH2,Shulei Xu; Jahanzeb Maqbool Hashmi; Sourav Chakraborty; Hari Subramoni; Dhabaleswar K. Panda,,ipdrm2019.txt
-4,2020,paper,Scheduling across Multiple Applications using Task-Based Programming Models,Minh Thanh Chung; Josef Weidendorfer; Philipp Samfass; Karl Fuerlinger; Dieter Kranzlmüller,,ipdrm2020.txt
-4,2020,paper,MENPS: A Decentralized Distributed Shared Memory Exploiting RDMA,Wataru Endo; Shigeyuki Sato; Kenjiro Taura,,ipdrm2020.txt
-4,2020,paper,RaDD Runtimes: Radical and Different Distributed Runtimes with SmartNICs,Ryan Eric Grant; Whit Schonbein; Scott Levy,,ipdrm2020.txt
-4,2020,paper,CODIR: Towards an MLIR Codelet Model Dialect,Ryan Kabrick; Diego A. Roa Perdomo; Siddhisanket Raskar; Jose Manuel Monsalve Diaz; Dawson Fox; Guang R. Gao,,ipdrm2020.txt
-4,2020,paper,DEMAC: A Modular Platform for HW-SW Co-Design,Diego A. Roa Perdomo; Ryan Kabrick; Jose Manuel Monsalve Diaz; Siddhisanket Raskar; Dawson Fox; Guang R. Gao,,ipdrm2020.txt
-4,2020,paper,MPI Meets Cloud: Case Study with Amazon EC2 and Microsoft Azure,Shulei Xu; Seyedeh Mahdieh Ghazimirsaeed; Jahanzeb Maqbool Hashmi; Hari Subramoni; Dhabaleswar K. Panda,,ipdrm2020.txt
-5,2022,talk,Challenges and Success Stories Migrating Software and Applications to Frontier,Sunita Chandrasekaran,,ipdrm2022.txt
-5,2022,talk,Global Tasking Model Using OpenMP: Myth or Reality in the Making,Abid Malik,,ipdrm2022.txt
-5,2022,paper,SABO: Dynamic MPI+OpenMP Resource Balancer,Cassandra Rocha Barbosa; Pierre Lemarinier; Guillaume Papauré; Marc Pérache; Michaël Krajecki,,ipdrm2022.txt
-5,2022,paper,LEC-PR: Proactive Recovery Method in Erasure-Coded Storage,Ying Song; Mingjie Yang; Bo Wang,,ipdrm2022.txt
-5,2022,paper,Petri Nets for Concurrent Programming,Marshall Rawson; Michael G. Rawson,,ipdrm2022.txt
-6,2023,paper,MPI-xCCL: A Portable MPI Library over Collective Communication Libraries for Various Accelerators,Chen-Chun Chen; Kawthar Shafie Khorassani; Pouya Kousha; Qinghua Zhou; Jinghan Yao; Hari Subramoni; Dhabaleswar K. Panda,,ipdrm2023.txt
-6,2023,paper,A gem5 Implementation of the Sequential Codelet Model: Reducing Overhead and Expanding the Software Memory Interface,Dawson Fox; Jose Manuel Monsalve Diaz; Xiaoming Li,,ipdrm2023.txt
-6,2023,paper,Dask-Extended External Tasks for HPC/ML In transit Workflows,Amal Gueroudji; Julien Bigot; Bruno Raffin; Robert B. Ross,,ipdrm2023.txt
-7,2025,talk,A Software Framework for Neuromorphic Computing,Catherine Schuman,,ipdrm2025.txt
-7,2025,talk,ChemComp: A Compilation Framework for Computing with Chemical Reaction Networks,Antonino Tumeo,,ipdrm2025.txt
-7,2025,paper,Error Analysis of Globally Distributed Workflow Management System,Sankha Dutta; Ozgur O. Kilic; Tatiana Korchuganova; Paul Nilsson; Sairam Sri Vatsavai; Kuan-Chieh Hsu; David K. Park; Joseph Boudreau; Tasnuva Chowdhury; Shengyu Feng; Raees Khan; Jaehyung Kim; Scott Klasky; Tadashi Maeno; Verena Ingrid Martinez Outschoorn; Norbert Podhorszki; Yihui Ren; Frédéric Suter; Wei Yang; Yiming Yang; Shinjae Yoo; Alexei Klimentov; Adolfy Hoisie,,ipdrm2025.txt
-7,2025,paper,MPI Communication Performance on AMD MI300A: Microbenchmarks and Applications,Goutham Kalikrishna Reddy Kuncham; Siyuan Zhang; Shoaib Mohammad; Chen-Chun Chen; Dhabaleswar K. Panda,,ipdrm2025.txt
-7,2025,paper,SmartNIC Data Exchange Framework,Zackary Savoie; Anthony Sicoie; Ryan Eric Grant,,ipdrm2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2016,keynote,IPDRM 2016 Keynote,Henry Hoffmann,,,ipdrm2016.txt
+1,2016,paper,Non-intrusive Migration of MPI Processes in OS-Bypass Networks,Simon Pickartz; Carsten Clauss; Stefan Lankes; Stephan Krempel; Thomas Moschny; Antonello Monti,,,ipdrm2016.txt
+1,2016,paper,Photon: Remote Memory Access Middleware for High-Performance Runtime Systems,Ezra Kissel; Martin Swany,,,ipdrm2016.txt
+1,2016,paper,Asynchronous Runtimes in Action: An Introspective Framework for a Next Gen Runtime,Joshua Suetterlein; Joshua Landwehr; Andrés Márquez; Joseph B. Manzano; Guang R. Gao,,,ipdrm2016.txt
+1,2016,paper,OWBP: Flash-Aware Offline Write Buffer Policy,Alireza Haghdoost; David H. C. Du,,,ipdrm2016.txt
+1,2016,paper,Topology-Aware Rank Reordering for MPI Collectives,Seyed Hessam Mirsadeghi; Ahmad Afsahi,,,ipdrm2016.txt
+1,2016,paper,GPUShare: Fair-Sharing Middleware for GPU Clouds,Anshuman Goswami; Jeffrey S. Young; Karsten Schwan; Naila Farooqui; Ada Gavrilovska; Matthew Wolf; Greg Eisenhauer,,,ipdrm2016.txt
+1,2016,paper,Performance Characterization of Hypervisor-and Container-Based Virtualization for HPC on SR-IOV Enabled InfiniBand Clusters,Jie Zhang; Xiaoyi Lu; Dhabaleswar K. Panda,,,ipdrm2016.txt
+1,2016,paper,Macaca: A Scalable and Energy-Efficient Platform for Coupling Cloud Computing with Distributed Embedded Computing,Heng Zhang; Chunliang Hao; Yanjun Wu; Mingshu Li,,,ipdrm2016.txt
+1,2016,paper,"Benchmarking Streaming Computation Engines: Storm, Flink and Spark Streaming",Sanket Chintapalli; Derek Dagit; Bobby Evans; Reza Farivar; Thomas Graves; Mark Holderbaugh; Zhuo Liu; Kyle Nusbaum; Kishorkumar Patil; Boyang Peng; Paul Poulosky,,,ipdrm2016.txt
+2,2017,paper,Characterizing and Improving the Performance of Many-Core Task-Based Parallel Programming Runtimes,Jaume Bosch; Xubin Tan; Carlos Álvarez; Daniel Jiménez-González; Xavier Martorell; Eduard Ayguadé,,,ipdrm2017.txt
+2,2017,paper,A Memory Heterogeneity-Aware Runtime System for Bandwidth-Sensitive HPC Applications,Kavitha Chandrasekar; Xiang Ni; Laxmikant V. Kalé,,,ipdrm2017.txt
+2,2017,paper,SmartBlock: An Approach to Standardizing In Situ Workflow Components,Alexis Champsaur; Jay F. Lofstead; Jai Dayal; Matthew Wolf; Greg Eisenhauer; Patrick M. Widener; Ada Gavrilovska,,,ipdrm2017.txt
+2,2017,paper,A Case Study in Computational Caching Microservices for HPC,John Jenkins; Galen M. Shipman; Jamaludin Mohd-Yusof; Kipton Barros; Philip H. Carns; Robert B. Ross,,,ipdrm2017.txt
+2,2017,paper,A Load-Balanced Parallel and Distributed Sorting Algorithm Implemented with PGX.D,Zahra Khatami; Sungpack Hong; Jinsoo Lee; Siegfried Depner; Hassan Chafi; J. Ramanujam; Hartmut Kaiser,,,ipdrm2017.txt
+2,2017,paper,Performance Prediction of HPC Applications on Intel Processors,Carlos Rosales; Antonio Gómez-Iglesias; Si Liu; Feng Chen; Lei Huang; Hang Liu; Antia Lamas-Linares; John Cazes,,,ipdrm2017.txt
+2,2017,paper,vPHI: Enabling Xeon Phi Capabilities in Virtual Machines,Stefanos Gerangelos; Nectarios Koziris,,,ipdrm2017.txt
+3,2019,paper,Assessing the Performance Impact of using an Active Global Address Space in HPX: A Case for AGAS,Parsa Amini; Hartmut Kaiser,,,ipdrm2019.txt
+3,2019,paper,Advert: An Asynchronous Runtime for Fine-Grained Network Systems,Ryan D. Friese; Antonino Tumeo; Roberto Gioiosa; Mark Raugas; Thomas Warfel,,,ipdrm2019.txt
+3,2019,paper,Sequential Codelet Model of Program Execution. A Super-Codelet model based on the Hierarchical Turing Machine,José Monsalve; Kevin Harms; Kalyan Kumaran; Guang R. Gao,,,ipdrm2019.txt
+3,2019,paper,Leveraging Network-level parallelism with Multiple Process-Endpoints for MPI Broadcast,Amit Ruhela; Bharath Ramesh; Sourav Chakraborty; Hari Subramoni; Jahanzeb Maqbool Hashmi; Dhabaleswar K. Panda,,,ipdrm2019.txt
+3,2019,paper,Characterizing the Performance of Executing Many-tasks on Summit,Matteo Turilli; André Merzky; Thomas J. Naughton; Wael R. Elwasif; Shantenu Jha,,,ipdrm2019.txt
+3,2019,paper,Design and Evaluation of Shared Memory CommunicationBenchmarks on Emerging Architectures using MVAPICH2,Shulei Xu; Jahanzeb Maqbool Hashmi; Sourav Chakraborty; Hari Subramoni; Dhabaleswar K. Panda,,,ipdrm2019.txt
+4,2020,paper,Scheduling across Multiple Applications using Task-Based Programming Models,Minh Thanh Chung; Josef Weidendorfer; Philipp Samfass; Karl Fuerlinger; Dieter Kranzlmüller,,,ipdrm2020.txt
+4,2020,paper,MENPS: A Decentralized Distributed Shared Memory Exploiting RDMA,Wataru Endo; Shigeyuki Sato; Kenjiro Taura,,,ipdrm2020.txt
+4,2020,paper,RaDD Runtimes: Radical and Different Distributed Runtimes with SmartNICs,Ryan Eric Grant; Whit Schonbein; Scott Levy,,,ipdrm2020.txt
+4,2020,paper,CODIR: Towards an MLIR Codelet Model Dialect,Ryan Kabrick; Diego A. Roa Perdomo; Siddhisanket Raskar; Jose Manuel Monsalve Diaz; Dawson Fox; Guang R. Gao,,,ipdrm2020.txt
+4,2020,paper,DEMAC: A Modular Platform for HW-SW Co-Design,Diego A. Roa Perdomo; Ryan Kabrick; Jose Manuel Monsalve Diaz; Siddhisanket Raskar; Dawson Fox; Guang R. Gao,,,ipdrm2020.txt
+4,2020,paper,MPI Meets Cloud: Case Study with Amazon EC2 and Microsoft Azure,Shulei Xu; Seyedeh Mahdieh Ghazimirsaeed; Jahanzeb Maqbool Hashmi; Hari Subramoni; Dhabaleswar K. Panda,,,ipdrm2020.txt
+5,2022,talk,Challenges and Success Stories Migrating Software and Applications to Frontier,Sunita Chandrasekaran,,,ipdrm2022.txt
+5,2022,talk,Global Tasking Model Using OpenMP: Myth or Reality in the Making,Abid Malik,,,ipdrm2022.txt
+5,2022,paper,SABO: Dynamic MPI+OpenMP Resource Balancer,Cassandra Rocha Barbosa; Pierre Lemarinier; Guillaume Papauré; Marc Pérache; Michaël Krajecki,,,ipdrm2022.txt
+5,2022,paper,LEC-PR: Proactive Recovery Method in Erasure-Coded Storage,Ying Song; Mingjie Yang; Bo Wang,,,ipdrm2022.txt
+5,2022,paper,Petri Nets for Concurrent Programming,Marshall Rawson; Michael G. Rawson,,,ipdrm2022.txt
+6,2023,paper,MPI-xCCL: A Portable MPI Library over Collective Communication Libraries for Various Accelerators,Chen-Chun Chen; Kawthar Shafie Khorassani; Pouya Kousha; Qinghua Zhou; Jinghan Yao; Hari Subramoni; Dhabaleswar K. Panda,,,ipdrm2023.txt
+6,2023,paper,A gem5 Implementation of the Sequential Codelet Model: Reducing Overhead and Expanding the Software Memory Interface,Dawson Fox; Jose Manuel Monsalve Diaz; Xiaoming Li,,,ipdrm2023.txt
+6,2023,paper,Dask-Extended External Tasks for HPC/ML In transit Workflows,Amal Gueroudji; Julien Bigot; Bruno Raffin; Robert B. Ross,,,ipdrm2023.txt
+7,2025,talk,A Software Framework for Neuromorphic Computing,Catherine Schuman,,,ipdrm2025.txt
+7,2025,talk,ChemComp: A Compilation Framework for Computing with Chemical Reaction Networks,Antonino Tumeo,,,ipdrm2025.txt
+7,2025,paper,Error Analysis of Globally Distributed Workflow Management System,Sankha Dutta; Ozgur O. Kilic; Tatiana Korchuganova; Paul Nilsson; Sairam Sri Vatsavai; Kuan-Chieh Hsu; David K. Park; Joseph Boudreau; Tasnuva Chowdhury; Shengyu Feng; Raees Khan; Jaehyung Kim; Scott Klasky; Tadashi Maeno; Verena Ingrid Martinez Outschoorn; Norbert Podhorszki; Yihui Ren; Frédéric Suter; Wei Yang; Yiming Yang; Shinjae Yoo; Alexei Klimentov; Adolfy Hoisie,,,ipdrm2025.txt
+7,2025,paper,MPI Communication Performance on AMD MI300A: Microbenchmarks and Applications,Goutham Kalikrishna Reddy Kuncham; Siyuan Zhang; Shoaib Mohammad; Chen-Chun Chen; Dhabaleswar K. Panda,,,ipdrm2025.txt
+7,2025,paper,SmartNIC Data Exchange Framework,Zackary Savoie; Anthony Sicoie; Ryan Eric Grant,,,ipdrm2025.txt
